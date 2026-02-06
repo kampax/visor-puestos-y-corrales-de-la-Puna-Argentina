@@ -16,6 +16,8 @@ Este repositorio contiene el código fuente de la aplicación de **Google Earth 
 * **Contexto Ambiental:** Visualización de NDVI, Elevación, Pendiente y Temperatura.
 * **Estadísticas Espaciales:** Gráficos automatizados por subcuenca.
 
+![App Screenshot](APP_puestos.png)
+
 
 ## 📖 Cita
 Si utiliza estos datos o el código, por favor cite el trabajo original:
