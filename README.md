@@ -2,7 +2,7 @@
 
 # Argentine Puna Puestos and Corrals Viewer
 
-[![Español](https://img.shields.io/badge/Leer_en-Español-red?style=for-the-badge&logo=google-earth&logoColor=white)]([README.es.md](https://github.com/kampax/visor-puestos-y-corrales-de-la-Puna-Argentina/blob/main/Readme.es.md))
+[![Español](https://img.shields.io/badge/Leer_en-Español-red?style=for-the-badge&logo=google-earth&logoColor=white)]([README.es.md](Readme.es.md))
 
 </div>
 
