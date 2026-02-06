@@ -17,6 +17,8 @@ This repository contains the source code for the **Google Earth Engine (GEE)** a
 * **Environmental Context:** Visualization of  NDVI, Elevation, Slope, and Temperature.
 * **Spatial Statistics:** Automated charts by sub-basin.
 
+![App Screenshot](APP puestos.png)
+
 
 
 ## 📖 Citation
