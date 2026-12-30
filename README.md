@@ -29,3 +29,4 @@ If you use this data or code, please cite:
 ## 🔗 Links
 * **Live App:** [GEE APP](https://cnavarro.projects.earthengine.app/view/puestos-y-corrales-en-la-puna-argentina)
 * **Dataset:** [CONICET Digital Repository](https://datosdeinvestigacion.conicet.gov.ar/handle/11336/281088)
+* **Dataset v2.0:** [Zenodo](https://doi.org/10.5281/zenodo.25769375)

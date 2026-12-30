@@ -6,7 +6,7 @@
 
 // --- 1. DATOS Y RECURSOS ---
 var subcuencas = ee.FeatureCollection("users/CarlosNavarro/Subccas_32"),
-    puestos = ee.FeatureCollection("users/cnavarro/Puestos/Maps_of_corrals_and_cattleRanches_in_the_ArgentinePuna_EPSG_32719"),
+    puestos = ee.FeatureCollection("users/cnavarro/Puestos/Maps_of_corrals_and_cattleRanches_in_the_ArgentinePuna_v2_EPSG32719"),
     Puna = ee.FeatureCollection("users/cnavarro/Puestos/StudyArea_edited");
 
 var NDVI = ee.Image("users/cnavarro/Puestos/NDVI_SR_SENTINEL_Median_2018-2022_Season1-12_InterAnnualMedian_EPSG32619_Pixel30");
@@ -204,6 +204,7 @@ mainPanel.add(envPanel);
 mainPanel.add(ui.Label('Autor: Casagranda-Navarro et al. 2026', {fontSize: '12px', color: '7f8c8d'}));
 mainPanel.add(ui.Label('Paper Original / Original Paper', {color: '2980b9', fontSize: '13px'}, 'https://dx.doi.org/10.2139/ssrn.6149297'));
 mainPanel.add(ui.Label('CONICET Dataset (Shapefile) 🦙', {color: '2980b9', fontSize: '13px', fontWeight: 'bold'}, 'https://datosdeinvestigacion.conicet.gov.ar/handle/11336/281088'));
+mainPanel.add(ui.Label('Zenodo Dataset v2.0 (Shapefile)', {color: '2980b9', fontSize: '13px', fontWeight: 'bold'}, 'https://doi.org/10.5281/zenodo.25769375'));
 
 // Inicializar componentes en el mapa
 Map.add(legend);
