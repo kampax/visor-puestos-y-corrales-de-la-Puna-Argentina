@@ -25,6 +25,6 @@ Si utiliza estos datos o el código, por favor cite el trabajo original:
 > DOI: [10.2139/ssrn.6149297](https://dx.doi.org/10.2139/ssrn.6149297)
 
 ## 🔗 Enlaces
-* **App en Vivo:** [GEE APP] (https://cnavarro.projects.earthengine.app/view/puestos-y-corrales-en-la-puna-argentina)
+* **App en Vivo:** [GEE APP](https://cnavarro.projects.earthengine.app/view/puestos-y-corrales-en-la-puna-argentina)
 * **Dataset:** [Repositorio Digital CONICET](https://datosdeinvestigacion.conicet.gov.ar/handle/11336/281088)
 * **Dataset v2.0:** [Zenodo](https://doi.org/10.5281/zenodo.25769375)
